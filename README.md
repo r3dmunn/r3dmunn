@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=200&section=header&text=Santino%20Rojas&fontSize=50&fontColor=ffffff&desc=Estudiante%20de%20Bioingenier%C3%ADa%20%7C%20UBA&descSize=18&descAlignY=60" alt="Santino Rojas, estudiante de Bioingeniería en la UBA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=220&section=header&text=Santino%20Rojas&fontSize=50&fontColor=ffffff&fontAlignY=32&desc=Estudiante%20de%20Bioingenier%C3%ADa%20%7C%20UBA&descSize=18&descAlignY=55" alt="Santino Rojas, estudiante de Bioingeniería en la UBA" width="100%"/>
+
+<img src="./ecg.svg" alt="Trazado de ECG animado" width="100%"/>
 
 *Programación aplicada a la salud* 🫀
 
@@ -12,7 +14,6 @@
 
 - 🎓 Estudiante de **Bioingeniería** en la UBA (cursando el CBC)
 - 💡 Me interesa desarrollar herramientas que unan **código y salud**
-- 🌱 Actualmente aprendiendo **C** y **Python**
 - 🎸 Fuera del código, toco la guitarra
 
 ## 🛠️ Tecnologías
@@ -22,6 +23,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+
+### 🌱 Aprendiendo ahora
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
 ## 🚀 Proyectos
 
